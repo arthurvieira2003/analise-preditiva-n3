@@ -175,4 +175,9 @@ analise-preditiva-n3/
 
 ---
 
+## Autores
+
+- Arthur Henrique Tscha Vieira
+- Rafael Rodrigues Ferreira de Andrade
+
 **Desenvolvido para a avaliação N3 de Análise Preditiva**
